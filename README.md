@@ -16,7 +16,7 @@ Deterministic: the line is a constant, so every run writes byte-identical output
 
 ## The line
 
-> I left at 7:30, but the car park barrier read my number plate as a banned lorry, so I spent the morning proving I'm not one.
+> Sorry I'm late — it's bin day, and the lorry took my car along with the bins. The crew waved. I waved back.
 
 ## License
 

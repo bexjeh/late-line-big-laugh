@@ -12,7 +12,7 @@ byte-identical output. No network, no randomness, no secrets.
 import os
 import sys
 
-EXCUSE = "I left at 7:30, but the car park barrier read my number plate as a banned lorry, so I spent the morning proving I'm not one."
+EXCUSE = "Sorry I'm late — it's bin day, and the lorry took my car along with the bins. The crew waved. I waved back."
 
 
 def main() -> int:
